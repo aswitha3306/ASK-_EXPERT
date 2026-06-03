@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard - Ask Expert</title>
+  <link rel="stylesheet" href="./user.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script>
+    function logout() {
+      alert("You have been logged out!");
+      window.location.href = "login.html";
+    }
+
+    function toggleDropdown() {
+      const dropdown = document.getElementById("dropdownMenu");
+      dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+    }
+    window.onclick = function(e) {
+      if (
+        !e.target.matches('.dropbtn') &&
+        !e.target.closest('#dropdownMenu')
+      ) {
+        const dropdown = document.getElementById("dropdownMenu");
+        if (dropdown && dropdown.style.display === "block") {
+          dropdown.style.display = "none";
+        }
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2><i>Ask Expert</i></h2>
+      <nav>
+        <div class="dropdown">
+          <button class="dropbtn" onclick="toggleDropdown()"><i class="fa-solid fa-bars"></i> Questions </button>
+          <div class="dropdown-content" id="dropdownMenu">
+            <a href="#">Post Question</a>
+            <a href="#">View Questions</a>
+          </div>
+        </div>
+        <a href="#">View Experts</a>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+      </nav>
+    </aside>
+    <main class="main-content">
+      <header>
+        <h1><i>WELCOME ,USER!!!</i></h1>
+        <br>
+        <ul>
+        <li><p><i>You can post your questions by selecting from the sidebar.</i></p></li>
+        <br>
+        <li><p><i>Browse answers from experts or explore their profiles.</i></p></li>
+        <br>
+        <li><p><i>Start learning and get your doubts cleared with confidence!</i></p></li>
+        </ul>
+      </header>
+    </main>
+  </div>
+</body>
+</html>

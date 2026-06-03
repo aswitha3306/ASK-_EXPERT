@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: lightgray;
+}
+.container {
+  display: flex;
+  height: 1000px;
+}
+.sidebar {
+  width: 220px;
+  background-color: darkblue;
+  color: white;
+  padding: 20px;
+}
+.sidebar h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.sidebar nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 4px;
+}
+.sidebar nav a:hover {
+  background-color: steelblue;
+}
+.logout-btn {
+  margin-top: 20px;
+  padding: 8px;
+  width: 100%;
+  background-color:white;
+  border: none;
+  color:black;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.logout-btn:hover {
+  background-color:lightcyan;
+}
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background-color: white;
+  font-size: 20px;
+}
+.main-content header h1 {
+  font-size: 28px;
+  color: navy;
+}
+.dropbtn {
+  background-color: transparent;
+  color: white;
+  padding: 10px;
+  font-size: 16px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+}
+.dropbtn:hover {
+  background-color: steelblue;
+}

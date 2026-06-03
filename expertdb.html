@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expert Dashboard - Ask Expert</title>
+  <link rel="stylesheet" href="./expert.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2><i>Ask Expert</i></h2>
+      <nav>
+        <a href="#"><i>ALL QUESTIONS</i></a>
+        <a href="#"><i>MY ANSWERS</i></a>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+      </nav>
+    </aside>
+    <main class="main-content">
+      <header>
+        <h1><i>WELCOME,EXPERT!!!!</i></h1>
+        <br>
+        <ul>
+        <li><p><i>View and respond to questions submitted by users.</i></p></li>
+        <br>
+        <li><p><i>Mark top-rated questions and share your expert insightss.</i></p></li>
+        <br>
+        <li><p><i>>Help learners grow by providing accurate and valuable answers!</i></p></li>
+        </ul>
+      </header>
+    </main>
+  </div>
+  <script>
+    function logout() {
+      alert("You have been logged out!");
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>

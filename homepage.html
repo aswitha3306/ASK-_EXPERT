@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HOME PAGE</title>
+  <link rel="stylesheet" href="./homepage.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <div class="container-fluid d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center">
+        <img src="./logo.png" class="logo" alt="logo" />
+      </div>
+      <div class="flex-grow-1 text-center">
+        <h1 class="main-title">BRAIN'S HUB</h1>
+      </div>
+      <div class="contact-info text-right">
+        <div class="contact-row">
+          <i class="fas fa-phone-alt"></i>
+          <span><b>Contact:</b> +91 98765 43210</span>
+        </div>
+        <div class="contact-row">
+          <i class="fas fa-envelope"></i>
+          <span><b>Email:</b> info@brains-hub.com</span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <nav class="navbar navbar-expand-lg">
+    <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-name">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navbar-name">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="homepage.html"><i class="fa-solid fa-house"></i> HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="http://localhost/SAMPLE/postque.py"><i class="fa-solid fa-question"></i> ASK QUESTION</a></li>
+        <li class="nav-item"><a class="nav-link" href="http://localhost/SAMPLE/viewE.py"><i class="fa-solid fa-eye"></i> VIEW EXPERT</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="loginDropdown" role="button" data-toggle="dropdown">
+            <i class="fa-solid fa-right-to-bracket"></i> LOGIN
+          </a>
+          <div class="dropdown-menu" aria-labelledby="loginDropdown">
+            <a class="dropdown-item" href="http://localhost/SAMPLE/loginU.py">User Login</a>
+            <a class="dropdown-item" href="http://localhost/SAMPLE/loginE.py">Expert Login</a>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="signinDropdown" role="button" data-toggle="dropdown">
+            <i class="fa-solid fa-user-plus"></i> SIGNIN
+          </a>
+          <div class="dropdown-menu" aria-labelledby="signinDropdown">
+            <a class="dropdown-item" href="http://localhost/SAMPLE/user_reg.py">User Signin</a>
+            <a class="dropdown-item" href="http://localhost/SAMPLE/expert_reg.py">Expert Signin</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <section>
+  <div class="container mt-3">
+    <marquee behavior="scroll" direction="left" scrollamount="3" class="marquee">
+      "Ask questions. Get expert answers. Learn better, faster, smarter."
+    </marquee>
+    <div id="expertCarousel" class="carousel slide" data-ride="carousel">
+      <ul class="carousel-indicators">
+        <li data-target="#expertCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#expertCarousel" data-slide-to="1"></li>
+        <li data-target="#expertCarousel" data-slide-to="2"></li>
+      </ul>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./ask1.jpg" alt="Ask a Question" class="d-block w-100">
+        </div>
+        <div class="carousel-item">
+          <img src="./ask2.jpg" alt="Expert Answers" class="d-block w-100">
+        </div>
+        <div class="carousel-item">
+          <img src="./ask3.jpg" alt="Learning Together" class="d-block w-100">
+        </div>
+      </div>
+      <a class="carousel-control-prev" href="#expertCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </a>
+      <a class="carousel-control-next" href="#expertCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </a>
+    </div>
+  </div>
+</section>
+<section class="mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fas fa-question-circle fa-3x mb-3 text-primary"></i>
+            <h5 class="card-title">Post Your Question</h5>
+            <p class="card-text">Have a doubt? Ask and get expert guidance.</p>
+            <a href="http://localhost/SAMPLE/postque.py" class="btn btn-primary">Ask Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fas fa-user-tie fa-3x mb-3 text-success"></i>
+            <h5 class="card-title">View Experts</h5>
+            <p class="card-text">Explore verified professionals by domain.</p>
+            <a href="http://localhost/SAMPLE/viewE.py" class="btn btn-success">Meet Experts</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fas fa-search fa-3x mb-3 text-info"></i>
+            <h5 class="card-title">Expert Answers</h5>
+            <p class="card-text">Find previously answered questions by topic.</p>
+            <a href="http://localhost/SAMPLE/searchans.py" class="btn btn-info">Search Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fas fa-star fa-3x mb-3 text-warning"></i>
+            <h5 class="card-title">Top Rated Answers</h5>
+            <p class="card-text">Explore highly rated expert responses.</p>
+            <a href="http://localhost/SAMPLE/rating.py" class="btn btn-warning text-white">View Top</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="how-it-works py-5">
+  <div class="container text-center">
+    <h2 class="mb-4">Discover the Benefits</h2>
+    
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <a href="">
+          <i class="fas fa-user-plus fa-3x mb-3 text-secondary"></i>
+          <h5>1. Subscribe to Experts</h5>
+          <p>Follow your favorite experts for priority responses and updates.</p>
+        </a>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <a href="">
+          <i class="fas fa-question-circle fa-3x mb-3 text-primary"></i>
+          <h5>2.Ask a Question for Free</h5>
+          <p>Try the service by asking your first question at no cost.</p>
+        </a>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <a href="">
+          <i class="fas fa-users fa-3x mb-3 text-success"></i>
+          <h5>3.Join the Community</h5>
+          <p>Engage with other users and experts in discussions and forums.</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <a href="">
+          <i class="fas fa-award fa-3x mb-3 text-warning"></i>
+          <h5>4.Earn Badges & Rewards</h5>
+          <p>Get recognized for your activity with badges and points.</p>
+        </a>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <a href="">
+          <i class="fas fa-lightbulb fa-3x mb-3 text-info"></i>
+          <h5>5.Get Personalized Recommendations</h5>
+          <p>Receive expert suggestions tailored to your interests.</p>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="bg-dark text-white pt-4 pb-3 mt-5">
+  <div class="container text-center">
+    <p class="mb-1">
+      &copy; 2025 Ask Expert | Empowering Minds with Knowledge 💡
+    </p>
+    <p>
+      Contact:info@brains-hub.com | Phone: +91 98765 43210
+    </p>
+    <div>
+      <a href="https://instagram.com" class="text-white mx-2"><i class="fab fa-instagram fa-lg"></i></a>
+      <a href="https://linkedin.com" class="text-white mx-2"><i class="fab fa-linkedin fa-lg"></i></a>
+      <a href="mailto:support@brain.com" class="text-white mx-2"><i class="fas fa-envelope fa-lg"></i></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+ 

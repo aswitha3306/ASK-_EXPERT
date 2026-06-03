@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Registration Form</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"/>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <style>
+    body {
+      background-color:navy; 
+      font-family: Arial, sans-serif;
+    }
+
+    .form-box {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      margin-top: 50px;
+    }
+
+    h2.text-center {
+      margin-bottom: 30px;
+      font-weight: bold;
+      color: navy;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 30px;
+    }
+  </style>
+
+  <script>
+    function lg() {
+      var user_name = document.forms["login"]["name"];
+      var user_number = document.forms["login"]["number"];
+
+      if (user_name.value.trim() === "") {
+        alert("Please enter your name.");
+        user_name.focus();
+        return false;
+      }
+
+      if (user_number.value.trim().length !== 10 || isNaN(user_number.value)) {
+        alert("Please enter a valid 10-digit mobile number.");
+        user_number.focus();
+        return false;
+      }
+
+      alert("Registered Successfully!");
+      return false; 
+    }
+  </script>
+</head>
+
+<body>
+  <form name="login"> 
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3"></div>
+
+        <div class="col-md-6 form-box">
+          <h2 class="text-center">User Registration Form</h2>
+
+          <div class="form-group">
+            <label>FULL NAME:</label>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name" class="form-control">
+          </div>
+
+          <div class="form-group">
+            <label>AGE:</label>
+            <input type="number" id="age" name="age" placeholder="Enter Your Age" class="form-control" required>
+          </div>
+
+          <div class="form-group">
+            <label>DOB:</label>
+            <input type="date" id="dob" name="dob" class="form-control" required>
+          </div>
+
+          <div class="form-group">
+            <label>ADDRESS:</label>
+            <input type="text" id="address" name="address" placeholder="Enter Your Address" class="form-control" required>
+          </div>
+
+          <div class="form-group">
+            <label>MOBILE NUMBER:</label>
+            <input type="tel" id="number" name="number" placeholder="Enter Your Number" class="form-control">
+          </div>
+
+          <div class="form-group">
+            <label>EMAIL:</label>
+            <input type="email" id="email" name="email" placeholder="Enter Your Email" class="form-control" required>
+          </div>
+
+          <div class="form-group">
+            <label>GENDER:</label>
+            <select id="gender" name="gender" class="form-control" required>
+              <option value="">Select Gender</option>
+              <option>Male</option>
+              <option>Female</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>CATEGORY:</label>
+            <select id="category" name="category" class="form-control" required>
+              <option value="">Select the Category</option>
+              <option>STUDENT</option>
+              <option>USER</option>
+              <option>PROFESSIONAL</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>UPLOAD PROFILE IMAGE:</label>
+            <input type="file" id="photo" name="profile" class="form-control" required>
+          </div>
+
+          <center>
+            <input type="submit" class="btn btn-success" name="submit">Register</button>
+          </center>
+        </div>
+        <div class="col-md-3"></div>
+      </div>
+    </div>
+  </form>
+</body>
+</html>
